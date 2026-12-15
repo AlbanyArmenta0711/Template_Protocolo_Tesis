@@ -1,0 +1,142 @@
+\PassOptionsToPackage{plainpages=false,pdfpagelabels}{hyperref}
+\documentclass[oneside,11pt]{CUEDthesisPSnPDF}
+\usepackage[utf8]{inputenc}
+\usepackage{amssymb,amsmath,array}
+\usepackage[ruled]{algorithm}
+\usepackage{algorithmic}
+\usepackage{pdfpages}
+\usepackage{graphicx} 
+\usepackage{subfloat}
+\usepackage{footnote}
+\usepackage{longtable}
+\usepackage{appendix}
+\usepackage{pgf-pie}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{pgfplots}
+\usepackage{dsfont}
+\usepackage{pdflscape}
+\usepackage{changepage}
+\usepackage{cleveref} 
+
+\ifpdf
+    \pdfinfo { /Title  (Título de la Tesis) %Campo a llenar
+               /Author (Nombre del Alumno) %Campo a llenar 
+               /CreationDate (YYYYMMDD)  %Campo a llenar 
+               /ModDate (YYYYMMDD) %Campo a llenar
+               /Subject (TESIS)
+               /Keywords (TESIS,DOCTORADO,MAESTRIA)}
+    \pdfcatalog { /PageMode (/UseOutlines)
+                  /OpenAction (fitbh)  }
+\fi
+
+\university{Universidad Autónoma de Baja California}
+\collegeordept{Instituto de Ingeniería}
+\program{Maestría y Doctorado en Ingeniería e Innovación Tecnológica}
+\title{Ingrese aquí el título de su tesis}
+\author{Nombre del Estudiante}
+\director{Dr/Dra. Nombre del Director}
+\codirector{Dr/Dra. Nombre del Codirector}
+\degreedate{Mes Año}
+
+\crest{\includegraphics[width=.18\textwidth]{uabc_shield} \includegraphics[scale = 0.25]{logo_ii}}
+
+% turn of those nasty overfull and underfull hboxes
+\hbadness=10000
+\hfuzz=50pt
+
+\begin{document}
+
+\renewcommand{\tablename}{Tabla}
+\renewcommand\listtablename{Tablas}
+\renewcommand\listfigurename{Figuras}
+\renewcommand\figurename{Figura}
+\renewcommand{\chaptername}{Capítulo}
+\renewcommand{\contentsname}{Contenido}
+\renewcommand{\appendixname}{Anexos}
+
+\baselineskip=18pt plus1pt
+
+\frontmatter
+\maketitle
+%set the number of sectioning levels that get number and appear in the contents
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+
+\tableofcontents
+\listoffigures
+\listoftables
+
+\mainmatter
+\chapter{Introducción}
+Breve párrafo que describa de manera general cada una de las secciones del capítulo. 
+
+\section{Planteamiento del Problema}
+Describe qué situación relevante, área de oportunidad que atiende, y/o carencias en la práctica se plantean resolver en la presente propuesta de investigación.
+
+\section{Justificación}
+Describe la utilidad y pertinencia de la propuesta de investigación, el aporte. Busca responder por qué hay que realizar la investigación. 
+
+\section{Hipótesis}
+Antes que nada formular preguntas de investigación, las cuales den lugar a la hipótesis que motiva la investigación.
+
+\section{Objetivos}
+\subsection{Objetivo General}
+Resumir la meta central y el alcance de la investigación, de preferencia, en una sola oración. Redactar con verbos en infinitivo y debe tener coherencia con el título y el problema planteado. 
+
+\subsection{Objetivos Específicos}
+Desglosan el objetivo principal, son pasos concretos, medibles y en secuencia. De igual forma se deben utilizar verbos en infinitivo. Es importante resaltar que no deben confundirse con las actividades del cronograma. 
+
+\chapter{Antecedentes}
+Presentar trabajos previos relevantes, presentes en bases de datos académicas. Organizarlos en conceptos o categorías, de tal forma que no solo se trate de redactar un resumen de cada uno, sino conectarlo con el problema de investigación. ¿en qué te ayuda conocer los conceptos? ¿en qué te ayuda identificarlos y catalogarlos? A partir de estos trabajos se va a sustentar tu trabajo de investigación, e.g., la metodología que seguirás, el flujo de trabajo, se identifican áreas de oportunidad y que realmente lo que planteas resuelve un problema existente. 
+
+Recuerda que debes citar cada trabajo al que se haga mención utilizando la etiqueta \emph{\textbackslash cite\{\}}, que da el siguiente resultado para citas directas: ``\cite{5370804} proponen en su trabajo que..." 
+
+También se pueden colocar citas indirectas por medio de \emph{\textbackslash citep\{\}}: ``En la literatura es posible encontrar el uso de diferentes técnicas de Aprendizaje Automático \citep{PCA}"
+
+\chapter{Fundamento Teórico}
+Colocar los conceptos clave que ayudarán a llevar a cabo la investigación, derivados de haber realizado la revisión de trabajos previos. 
+
+Toda imagen o tabla que se coloque debe ser descrita o por lo menos referida en texto. Por ejemplo:
+
+``Tal como se puede observar en la Tabla \ref{tab:tabla_ejemplo}..."
+\begin{table}[ht]
+  \centering 
+  \caption{Ejemplo de Tabla} 
+  \label{tab:tabla_ejemplo}
+  \begin{tabular} {|c c c c|}
+    \hline 
+    Col1 & Col2 & Col3 & Col4 \\
+    \hline
+    1 & 2 & 3 & 4\\ 
+    5 & 6 & 7 & 8 \\ 
+    \hline
+  \end{tabular}
+\end{table}
+
+``Esto se ilustra en la Figura \ref{fig:imagen_ejemplo}"
+\begin{figure}
+  \centering
+  \includegraphics[scale = 0.15]{instituto.png}
+  \caption{Imagen de ejemplo} 
+  \label{fig:imagen_ejemplo}
+\end{figure}
+
+\chapter{Metodología}
+Detallar el método que seguirás para el desarrollo de la investigación, materiales a utilizar, qué tipo de datos tendrás que recolectar, con qué equipo, entre otros. 
+
+\section{Materiales}
+\section{Métodos}
+
+\chapter{Cronograma de Actividades}
+Planear y distribuir actividades y entregables a lo largo del tiempo previsto para maestría o doctorado, iniciando desde la revisión detallada del estado del arte hasta el examen de grado. 
+
+
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{Referencias}
+\bibliographystyle{jmb}
+\renewcommand{\bibname}{Referencias}
+\bibliography{references}
+
+\end{document}
